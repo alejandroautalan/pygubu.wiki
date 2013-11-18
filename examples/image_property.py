@@ -1,4 +1,4 @@
-# command_properties.py
+# image_property.py
 import os
 import tkinter as tk
 import pygubu
