@@ -1,6 +1,6 @@
 # Image property
 
-Some tk widgets have an **image** property. This properties accept an image file name that will be used when the widget is created.
+Some tk widgets have an **image** property. In pygubu, this property accept an image file name that will be used when the widget is created.
 
 ## Using images in pygubu
 
