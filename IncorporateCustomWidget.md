@@ -3,7 +3,7 @@
 > Note: this is a fairly new feature and may change in the future.
 
 Suppose we have a custom widget and we want to incorporate it into
-pygubu-builder. Our widget is called TimeWidget and lives in the
+pygubu-designer. Our widget is called TimeWidget and lives in the
 timewidget.py module. This in turn is part of our application called
 customapp, and its main module is testapp.py.
 
