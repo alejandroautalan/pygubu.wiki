@@ -8,3 +8,4 @@ Usage Pages:
 * [[Widget control variable properties|VariableProperty]]
 * [[Howto create a menu|MenuTipsAndTricks]]
 * [[Make widget resizable|Make-widget-resizable]]
+* [[Incorporating a custom widget|IncorporateCustomWidget]]
