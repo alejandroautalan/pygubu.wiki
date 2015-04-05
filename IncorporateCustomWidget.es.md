@@ -97,6 +97,13 @@ en **Editar->Preferencias->Custom Widgets**.
 Luego de esto, es necesario reiniciar pygubu-designer para que podamos
 ver el nuevo widget disponible para crear interfaces.
 
-== Agregando las propiedades especfíficas del widget
+## Agregando las propiedades especfíficas del widget
 
 TODO :|
+
+## Files
+
+[timewidget.py](examples/customapp/timewidget.py)
+[customappwidgets.py](examples/customapp/customappwidgets.py)
+[testapp.py](examples/customapp/testapp.py)
+[testapp.ui](examples/customapp/testapp.ui)

@@ -105,3 +105,10 @@ and see the new widget available for creating interfaces.
 ## Adding widget custom properties
 
 TODO ... ;)
+
+## Files
+
+[timewidget.py](examples/customapp/timewidget.py)
+[customappwidgets.py](examples/customapp/customappwidgets.py)
+[testapp.py](examples/customapp/testapp.py)
+[testapp.ui](examples/customapp/testapp.ui)
