@@ -1,12 +1,13 @@
 # How to capture Window Delete Event
 
 To capture the window delete event you call the ***protocol*** method in the toplevel widget of your UI, and pass a callback function that will be called on that event.
-Finally, inside the callback you need to call the ***destroy*** on the toplevel widget.
+Finally, inside the callback you need to call the ***destroy*** method on the toplevel widget.
 
 
 Example when the root widget of your UI is a Frame:
 
 [demo1.py](examples/windowdeleteevent/demo1.py)
+
 [demo1.ui](examples/windowdeleteevent/demo1.ui)
 
 
@@ -38,6 +39,7 @@ if __name__ == '__main__':
 Example when the root widget of your UI is a Toplevel:
 
 [demo2.py](examples/windowdeleteevent/demo2.py)
+
 [demo2.ui](examples/windowdeleteevent/demo2.ui)
 
 ```python
