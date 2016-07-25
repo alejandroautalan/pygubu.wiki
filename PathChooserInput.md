@@ -16,10 +16,10 @@ It has the following properties:
 
 **textvariable**: an optional textvariable that is assigned to the entry widget.
 
-The Pathchooserinput generates a virtual event named "**<<PathChooserPathChanged>>**"
+The Pathchooserinput generates a virtual event named **\<\<PathChooserPathChanged\>\>**
 when the path is changed. More specifically when:
 
-* the user changed the text and pressed <Enter> key inside the entry
+* the user changed the text and pressed \<Enter\> key inside the entry
 * the user changed the text and the entry looses the focus
 * the user selected a path using the search button.
 
