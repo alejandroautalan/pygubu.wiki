@@ -10,3 +10,7 @@ Usage Pages:
 * [[Howto capture WM_DELETE_WINDOW event |CapturingDeleteWindowEvent]]
 * [[Make widget resizable|Make-widget-resizable]]
 * [[Incorporating a custom widget|IncorporateCustomWidget]]
+
+Pygubu Widgets:
+
+* [[PathChooserInput|PathChooserInput]]
