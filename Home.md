@@ -10,6 +10,7 @@ Usage Pages:
 * [[Howto capture WM_DELETE_WINDOW event |CapturingDeleteWindowEvent]]
 * [[Make widget resizable|Make-widget-resizable]]
 * [[Incorporating a custom widget|IncorporateCustomWidget]]
+* [[TkApplication class vs tk.Toplevel widget| TkApplication vs tk.Toplevel]]
 
 Pygubu Widgets:
 
