@@ -3,6 +3,8 @@ Welcome to the pygubu wiki!
 Usage Pages:
 
 * [[Overview|overview]]
+* [[Using the tk.Toplevel Widget|Using the tk.Tolevel widget]]
+* [[TkApplication class vs tk.Toplevel widget| TkApplication vs tk.Toplevel]]
 * [[Widget command properties|CommandProperties]]
 * [[Widget image property|ImageProperty]]
 * [[Widget control variable properties|VariableProperty]]
@@ -10,7 +12,6 @@ Usage Pages:
 * [[Howto capture WM_DELETE_WINDOW event |CapturingDeleteWindowEvent]]
 * [[Make widget resizable|Make-widget-resizable]]
 * [[Incorporating a custom widget|IncorporateCustomWidget]]
-* [[TkApplication class vs tk.Toplevel widget| TkApplication vs tk.Toplevel]]
 
 Pygubu Widgets:
 
