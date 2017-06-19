@@ -3,7 +3,7 @@ Welcome to the pygubu wiki!
 Usage Pages:
 
 * [[Overview|overview]]
-* [[Using-the-tk.Toplevel-Widget|Using the tk.Tolevel widget]]
+* [[Using the tk.Tolevel widget|Using-the-tk.Toplevel-Widget]]
 * [[TkApplication class vs tk.Toplevel widget| TkApplication vs tk.Toplevel]]
 * [[Widget command properties|CommandProperties]]
 * [[Widget image property|ImageProperty]]
