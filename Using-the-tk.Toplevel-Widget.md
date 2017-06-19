@@ -3,7 +3,7 @@ It allows to configure a Toplevel widget using the pygubu-designer.
 
 ## Usage recomendations
 
-* Is better to use a Frame as the first and only child of the toplevel. This helps when you want to set the main window resizable.  Then put all other widgets inside the frame.
+* It is better to use a Frame as the first and only child of the toplevel. This helps when you want to set the main window resizable.  Then put all other widgets inside the frame.
 
 ## Minimal example
 
