@@ -1,6 +1,6 @@
 Without TkApplication, you cannot have menus.
 
-Usage Pages:
+general usage:
 
 * [[overview|2 overview]]
 * [[Using the tk.Toplevel widget|5 Using-the-tk.Toplevel-Widget]]
@@ -13,6 +13,6 @@ Usage Pages:
 * [[Make widget resizable|Make-widget-resizable]]
 * [[Incorporating a custom widget|IncorporateCustomWidget]]
 
-Pygubu Widgets:
+advanced use of Pygubu:
 
 * [[PathChooserInput|PathChooserInput]]
