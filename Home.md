@@ -1,4 +1,4 @@
-Without TkApplication, you cannot have menus.
+Without TkApplication, you cannot have menus (see [page 5](https://github.com/alejandroautalan/pygubu/wiki/5-TkApplication-vs-Tk.Toplevel)).
 
 general usage:
 
