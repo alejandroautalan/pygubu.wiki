@@ -4,7 +4,7 @@ These come in handy while designing via GUI builder. You can link "varival" to a
  
 `print 'current value is '  , self.builder.tkvariables.__getitem__('varival').get()  `
 
-will print different numbers when you pull the slider back and forth with the mouse, if you have followed the example code from this wiki.
+will print different numbers when you pull the slider back and forth with the mouse, if you have followed the example code from this wiki. Note that those vars may not be initialized, they assume the designed values only after being manually operated once.
 
 ***
 
