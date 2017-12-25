@@ -4,4 +4,6 @@
 
 3. Why is there almost nothing about pygubu on the internet? Is ist so bad?
 
-4. Are we tkinter people stuck with pygubu, because PAGE crashes all the time?
+4. Q: Are we tkinter people stuck with pygubu, because PAGE crashes all the time? 
+
+4. A: No, [Rapyd-Tk](http://www.bitflipper.ca/rapyd/download.html) comes to the rescue with its nice workflow.
