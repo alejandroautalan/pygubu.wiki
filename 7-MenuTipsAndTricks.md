@@ -2,12 +2,12 @@
 
 Before a menu can become visible, some py code must be added manually into the app.py file e.g.:
 
-`self.mainmenu =  menu = builder.get_object('Menu_1')      # Menu_1 = std name
+`self.mainmenu =  menu = builder.get_object('Menu_1')      # Menu_1 = std name`
 
- e=self.set_menu(menu)  
+`e=self.set_menu(menu)  `
 
- e=builder.connect_callbacks(self) 
-`
+`e=builder.connect_callbacks(self) `
+
 
 To create a menu you can use the following widgets: Menu, Menuitem.Command, Menuitem.Checkbutton, Menuitem.Radiobutton, Menuitem.Submenu and Menuitem.Separator.
 
