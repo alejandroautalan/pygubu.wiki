@@ -1,6 +1,14 @@
 # Control variable properties
 
-Some tk widgets have properties named **variable** or **textvarible**. Those properties contain **control variables**, objects that are used to control the value behind the widget. In pygubu, this property accept an string identifier that will be used as the name of the variable when the widget is created.
+These come in handy while designing via GUI builder. You can link "varival" to a slider widget as well as an entry widget. Then, without any work needed programmatically, when you move the slider using a mouse at run time, the "varival" number will change visibly in the entry widget as well. "varival" can be programmatically accessed in the python app code similar to this:
+ 
+`print 'current value is '  , self.builder.tkvariables.__getitem__('varival').get()  `
+
+will print different numbers when you pull the slider back and forth with the mouse, if you have followed the example code from this wiki.
+
+***
+
+Some tk widgets have properties named **variable** or **textvarible**. Those properties contain **control variables**, objects that are used to control the value behind the widget. In pygubu, this property accepts a string identifier that will be used as the name of the variable when the widget is created.
 
 ## Using control variables in pygubu
 
