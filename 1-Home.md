@@ -4,10 +4,10 @@ Usage Pages:
 
 * [[overview|2 overview]]
 * [[Using the tk.Toplevel widget|5 Using-the-tk.Toplevel-Widget]]
-* [[5 TkApplication class vs tk.Toplevel widget| TkApplication vs tk.Toplevel]]
+* [[TkApplication class vs tk.Toplevel widget|5 TkApplication vs tk.Toplevel]]
 * [[Widget command properties|CommandProperties]]
 * [[Widget image property|ImageProperty]]
-* [[Widget control variable properties|VariableProperty]]
+* [[Widget control variable properties|3 VariableProperty]]
 * [[Howto create a menu|MenuTipsAndTricks]]
 * [[Howto capture WM_DELETE_WINDOW event |CapturingDeleteWindowEvent]]
 * [[Make widget resizable|Make-widget-resizable]]
