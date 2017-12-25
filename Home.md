@@ -1,4 +1,4 @@
-Welcome to the pygubu wiki!
+Without TkApplication, you cannot have menus.
 
 Usage Pages:
 
