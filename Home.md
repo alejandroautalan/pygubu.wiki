@@ -1,4 +1,4 @@
-Without TkApplication, you cannot have menus (see [page 5](https://github.com/alejandroautalan/pygubu/wiki/5-TkApplication-vs-Tk.Toplevel)).
+Pygubu really shines as the **GUI builder** in a python RAD IDE, such as based on LiClipse (which includes git and debug GUIs, plus lint/pep tooling if so desired). Though some manual text editing remains.
 
 general usage:
 
@@ -16,3 +16,5 @@ general usage:
 advanced use of Pygubu:
 
 * [[PathChooserInput|PathChooserInput]]
+
+Without TkApplication, you cannot have menus (see [page 5](https://github.com/alejandroautalan/pygubu/wiki/5-TkApplication-vs-Tk.Toplevel)).
