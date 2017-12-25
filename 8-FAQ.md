@@ -3,3 +3,5 @@
 2. Why is there not one comprehensive demo with all features: buttons, menues, variables etc., so one can use it as a skeleton app and only comment out inactive code parts?
 
 3. Why is there almost nothing about pygubu on the internet? Is ist so bad?
+
+4. Are we tkinter people stuck with pygubu, because PAGE crashes all the time?
