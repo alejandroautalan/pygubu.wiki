@@ -8,8 +8,8 @@ Usage Pages:
 * [[Widget command properties|CommandProperties]]
 * [[Widget image property|ImageProperty]]
 * [[Widget control variable properties|3 VariableProperty]]
-* [[Howto create a menu|MenuTipsAndTricks]]
-* [[Howto capture WM_DELETE_WINDOW event |CapturingDeleteWindowEvent]]
+* [[Howto create a menu|7 MenuTipsAndTricks]]
+* [[Howto capture WM_DELETE_WINDOW event |6 Capture DeleteWindowEvent]]
 * [[Make widget resizable|Make-widget-resizable]]
 * [[Incorporating a custom widget|IncorporateCustomWidget]]
 
