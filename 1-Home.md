@@ -2,9 +2,9 @@ Without TkApplication, you cannot have menus.
 
 Usage Pages:
 
-* [[Overview|overview]]
-* [[Using the tk.Toplevel widget|Using-the-tk.Toplevel-Widget]]
-* [[TkApplication class vs tk.Toplevel widget| TkApplication vs tk.Toplevel]]
+* [[2 Overview|overview]]
+* [[5 Using the tk.Toplevel widget|Using-the-tk.Toplevel-Widget]]
+* [[5 TkApplication class vs tk.Toplevel widget| TkApplication vs tk.Toplevel]]
 * [[Widget command properties|CommandProperties]]
 * [[Widget image property|ImageProperty]]
 * [[Widget control variable properties|VariableProperty]]
