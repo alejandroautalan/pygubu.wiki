@@ -4,7 +4,7 @@ general usage:
 
 * [[overview of the GUI|2 GUI overview]]
 * [[Using the tk.Toplevel widget|5 Using-the-tk.Toplevel-Widget]]
-* [[TkApplication class vs tk.Toplevel widget|5 TkApplication vs tk.Toplevel]]
+* [[TkApplication class vs tk.Toplevel widget|4 TkApplication vs tk.Toplevel]]
 * [[Widget command properties|CommandProperties]]
 * [[Widget image property|ImageProperty]]
 * [[Widget control variable properties|3 VariableProperty]]
