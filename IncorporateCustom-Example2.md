@@ -41,6 +41,17 @@ register_widget('tkcalendarwidgets.dateentry', DateEntryBuilder,
 Here I register the builder class with: **tkcalendarwidgets.dateentry** where **tkcalendarwidgets** is the python module name and **dateentry** a unique widget name that I choosed.
 (Remember, if you change the classname of the builder, you will need to manually modify the xml ui file or create a new one)
 
+Once the tkcalendarwidgets module is finished: open pygubu-designer go to Edit > Preferences > Custom Widgets click '+' add button, select tkcalendarwidgets.py module.
+
+image
+
+Close and restart pygubu-designer, the new widget will be available in the widget toolbar.
+
+image2
+
+Now edit and create your main UI file.
+
+
 ```python
 # file: myapp.py
 
