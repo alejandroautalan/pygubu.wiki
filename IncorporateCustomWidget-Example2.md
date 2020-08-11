@@ -43,103 +43,34 @@ Here I register the builder class with: **tkcalendarwidgets.dateentry** where **
 
 Once the tkcalendarwidgets module is finished: open pygubu-designer go to Edit > Preferences > Custom Widgets click '+' add button, select tkcalendarwidgets.py module.
 
-![img2](incorporate_custom_widget/preferences1.png)
+![preferences](incorporate_custom_widget/preferences1.png)
 
 Close and restart pygubu-designer, the new widget will be available in the widget toolbar.
 
-![img2](incorporate_custom_widget/toolbar1.png)
+![toolbar](incorporate_custom_widget/toolbar1.png)
 
 Now edit and create your main UI file.
 
+Files for this section:
+* [requirements.txt](examples/myapp1/requirements.txt)
+* [tkcalendarwidgets.py](examples/myapp1/tkcalendarwidgets.py)
+* [myapp.py](examples/myapp1/testapp.py)
+* [main.ui](examples/myapp1/main.ui)
 
-```python
-# file: myapp.py
-
-import os
-import pygubu
-
-
-PROJECT_PATH = os.path.dirname(__file__)
-PROJECT_UI = os.path.join(PROJECT_PATH, "main.ui")
-
-
-class MyApp:
-    def __init__(self):
-        self.builder = builder = pygubu.Builder()
-        builder.add_resource_path(PROJECT_PATH)
-        builder.add_from_file(PROJECT_UI)
-        self.mainwindow = builder.get_object('mainwindow')
-        builder.connect_callbacks(self)
-    
-
-    def run(self):
-        self.mainwindow.mainloop()
-
-if __name__ == '__main__':
-    app = MyApp()
-    app.run()
-```
-
-file: main.ui
-```xml
-<?xml version='1.0' encoding='utf-8'?>
-<interface>
-  <object id="mainwindow" class="tk.Toplevel">
-    <property name="height">200</property>
-    <property name="width">200</property>
-    <child>
-      <object id="mainframe" class="ttk.Frame">
-        <property name="height">200</property>
-        <property name="padding">5</property>
-        <property name="width">200</property>
-        <layout>
-          <property name="column">0</property>
-          <property name="propagate">True</property>
-          <property name="row">0</property>
-        </layout>
-        <child>
-          <object id="Label_1" class="ttk.Label">
-            <property name="padding">0 10</property>
-            <property name="text" translatable="yes">A tkcalendar DateEntry Widget:</property>
-            <layout>
-              <property name="column">0</property>
-              <property name="propagate">True</property>
-              <property name="row">0</property>
-            </layout>
-          </object>
-        </child>
-        <child>
-          <object id="dateentry_1" class="tkcalendarwidgets.dateentry">
-            <layout>
-              <property name="column">0</property>
-              <property name="propagate">True</property>
-              <property name="row">1</property>
-            </layout>
-          </object>
-        </child>
-      </object>
-    </child>
-  </object>
-</interface>
-```
 
 ## Requirement 2
 The DateEntry widget has some options that I want to change, for example:
 
     DateEntry(top, width=12, background='darkblue',foreground='white', borderwidth=2, year=2010)
 
-### Option 1 - Use code
+### Option 1 - Quick and dirty: try to use code
+
+In code, you can get a reference to the widget and modify its properties.
 
 ```python
 # file: myapp.py
 
-import os
-import pygubu
-
-
-PROJECT_PATH = os.path.dirname(__file__)
-PROJECT_UI = os.path.join(PROJECT_PATH, "issue196.ui")
-
+# ...
 
 class MyApp:
     def __init__(self):
@@ -148,12 +79,65 @@ class MyApp:
         builder.add_from_file(PROJECT_UI)
         self.mainwindow = builder.get_object('mainwindow')
         builder.connect_callbacks(self)
+        
+        dateentry = builder.get_object('dateentry_1')
+        dateentry.configure(width=12,
+                            background='darkblue',
+                            foreground='white',
+                            borderwidth=2)
     
-
-    def run(self):
-        self.mainwindow.mainloop()
-
-if __name__ == '__main__':
-    app = MyApp()
-    app.run()
+# ...
 ```
+
+### Option 2 - The widget uses some standard tk options for configuration
+
+If the widget uses some standar tk options for configure itself, you can define them
+in the Builder class. 
+Documentation for DateEntry sais that it supports the following options.
+Standar options: cursor, font, borderwidth, state, foreground, background,
+selectbackground, selectforeground
+Specific options: disabledbackground, disabledforeground
+
+Note: this options names are common to Tk and already defined in pygubu-designer.
+So you can add them to the class definition and pygubu-designer will display them.
+
+
+```python
+# file: tkcalendarwidgets.py
+
+# ...
+
+class DateEntryBuilder(BuilderObject):
+    class_ = DateEntry
+    
+    OPTIONS_STANDARD = ('cursor', 'font', 'borderwidth', 'state',
+                        'foreground', 'background', 'selectbackground',
+                        'selectforeground')
+    OPTIONS_SPECIFIC =  ('disabledbackground', 'disabledforeground')
+    properties = OPTIONS_STANDARD + OPTIONS_SPECIFIC
+
+# ...
+```
+
+Run the designer again and edit the properties:
+
+![screen1](incorporate_custom_widget/screen1.png)
+
+Files for this section:
+* [requirements.txt](examples/myapp2/requirements.txt)
+* [tkcalendarwidgets.py](examples/myapp2/tkcalendarwidgets.py)
+* [myapp.py](examples/myapp2/testapp.py)
+* [main.ui](examples/myapp2/main.ui)
+
+
+
+### Option 3 - Widget specific options
+
+
+Specific options: year, month, day, headersbackground, headersforeground
+
+
+
+
+
+
