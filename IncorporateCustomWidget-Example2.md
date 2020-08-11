@@ -94,13 +94,16 @@ class MyApp:
 If the widget uses some standar tk options for configure itself, you can define them
 in the Builder class. 
 Documentation for DateEntry sais that it supports the following options.
+
 Standar options: cursor, font, borderwidth, state, foreground, background,
 selectbackground, selectforeground
+
 Specific options: disabledbackground, disabledforeground
 
 Note: this options names are common to Tk and already defined in pygubu-designer.
 So you can add them to the class definition and pygubu-designer will display them.
 
+Edit the builder class and add the OPTIONS_STANDARD and OPTIONS_SPECIFIC properties.
 
 ```python
 # file: tkcalendarwidgets.py
@@ -119,7 +122,7 @@ class DateEntryBuilder(BuilderObject):
 # ...
 ```
 
-Run the designer again and edit the properties:
+Run the designer again and edit the main program:
 
 ![screen1](incorporate_custom_widget/screen1.png)
 
