@@ -43,11 +43,11 @@ Here I register the builder class with: **tkcalendarwidgets.dateentry** where **
 
 Once the tkcalendarwidgets module is finished: open pygubu-designer go to Edit > Preferences > Custom Widgets click '+' add button, select tkcalendarwidgets.py module.
 
-image
+![img2](incorporate_custom_widget/preferences1.png)
 
 Close and restart pygubu-designer, the new widget will be available in the widget toolbar.
 
-image2
+![img2](incorporate_custom_widget/toolbar1.png)
 
 Now edit and create your main UI file.
 
