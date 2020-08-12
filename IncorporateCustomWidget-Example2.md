@@ -91,19 +91,20 @@ class MyApp:
 
 ### Option 2 - The widget uses some standard tk options for configuration
 
-If the widget uses some standar tk options for configure itself, you can define them
+If the widget uses some standar tk options to configure itself, you can define them
 in the Builder class. 
 Documentation for DateEntry sais that it supports the following options.
 
-Standar options: cursor, font, borderwidth, state, foreground, background,
-selectbackground, selectforeground
+Standar options: **cursor**, **font**, **borderwidth**, **state**, **foreground**, **background**,
+**selectbackground**, **selectforeground**
 
-Specific options: disabledbackground, disabledforeground
+Specific options: **disabledbackground**, **disabledforeground**
 
 Note: this options names are common to Tk and already defined in pygubu-designer.
 So you can add them to the class definition and pygubu-designer will display them.
 
-Edit the builder class and add the OPTIONS_STANDARD and OPTIONS_SPECIFIC properties.
+Edit the builder class and add the **OPTIONS_STANDARD** and **OPTIONS_SPECIFIC** properties.
+
 
 ```python
 # file: tkcalendarwidgets.py
@@ -122,7 +123,7 @@ class DateEntryBuilder(BuilderObject):
 # ...
 ```
 
-Run the designer again and edit the main program:
+Run the designer again. Now you can edit the specified properties in the main interface:
 
 ![screen1](incorporate_custom_widget/screen1.png)
 
@@ -136,11 +137,29 @@ Files for this section:
 
 ### Option 3 - Widget specific options
 
+DateEntry also supports specific options, some of them are: year, month, day, headersbackground, headersforeground.
+Howto edit them? First you need to identify the type of property.
 
-Specific options: year, month, day, headersbackground, headersforeground
+Pygubu-designer supports editing the following property editors:
 
-
-
-
-
+- entry: any text
+- alphanumentry: alphanumeric text
+- commandentry: command editor
+- choice: simple choice selector
+- choice_key: choice selector implemented with pygubu combobox widget.
+- spinbox: spinbox editor
+- text: text area editor
+- checkbutton: check button editor
+- naturalnumber: entry for natural number input
+- integernumber: entry for integer numbers
+- realnumber: entry for real number input
+- geometryentry: Tk geometry
+- colorentry: color editor
+- dimensionentry: Tk dimension editor
+- twodimensionentry: Tk dimension editor (two dimensions)
+- fourdimensionentry: Tk dimension editor (four dimensions)
+- fontentry: 
+- imageentry: 
+- pixelcoordinateentry: 
+- relativeentry:
 
