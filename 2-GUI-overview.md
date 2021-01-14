@@ -11,20 +11,20 @@ This section shows the widgets available to use. It is divided in two main  bran
 
 ### Container widgets
 
-This are the only widgets allowed to be inserted as root elements of the Widget Tree. You need to add one of this to continue adding widgets as children of the container widget.
+These are the only widgets allowed to be inserted as root elements of the Widget Tree. You need to add one of this to continue adding widgets as children of the container widget.
 
 ### Control & Display widgets
 
-This are the standard control widgets included in tk.
+These are the standard control widgets included in tk.
 
 ### Pygubu Helpers
 
-This widgets are used to facilitate the creation of other widgets such as: Menuitems, Notebook Tabs, Panedwindow Panes, Treeview Columns, etc.
+These widgets are used to facilitate the creation of other widgets such as: Menuitems, Notebook Tabs, Panedwindow Panes, Treeview Columns, etc.
 
 
 ### Pygubu Widgets
 
-This are custom widgets used to build the pygubu main window and are available to use.
+These are custom widgets used to build the pygubu main window and are available to use.
 
 
 ## Widgets Tree
