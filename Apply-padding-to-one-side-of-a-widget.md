@@ -45,7 +45,7 @@ If you want to apply pady 50 to the bottom only, set pady **0 50**
 
 The value of zero (0) means you don't want to set a value for that side, but you could specify a different value for each side.
 
-For example, if you wanted the left side to have more spacing than the right:
+For example, if you wanted the right side to have more spacing than the left:
 padx **20 40**
 
 ![padx_diff](https://user-images.githubusercontent.com/45316730/130281340-2d7b837c-c21c-48c1-ab52-eac81f3f96b1.png)
