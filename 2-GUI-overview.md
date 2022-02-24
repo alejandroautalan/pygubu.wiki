@@ -7,19 +7,19 @@ The main interface is composed of the following sections:
 
 ## Widgets Panel
 
-This section shows the widgets available to use. It is divided in two main  branches, tk widgets and ttk widgets.
+This section shows the tkinter widgets available to use. It has two main branches, tk (older) and ttk (newer).
 
 ### Container widgets
 
-These are the only widgets allowed to be inserted as root elements of the Widget Tree. You need to add one of this to continue adding widgets as children of the container widget.
+These are the only widgets permitted as root elements of the Widget Tree. You need to add one of these to continue adding widgets as children of the container widget.
 
 ### Control & Display widgets
 
-These are the standard control widgets included in tk.
+These are the basic widgets included in tkinter.
 
 ### Pygubu Helpers
 
-These widgets are used to facilitate the creation of other widgets such as: Menuitems, Notebook Tabs, Panedwindow Panes, Treeview Columns, etc.
+These are combinations of standard widgets that implement popular UI design patterns.
 
 
 ### Pygubu Widgets
@@ -33,9 +33,9 @@ Shows the widgets included in the project as a tree hierarchy.
 
 ### Adding a widget
 
-To add a widget to the tree, simply select the widget that will be the parent of the new widget and click the icon of the new widget on the Widgets Panel.
+To add a widget to the tree, select the widget that will be the new widget's parent and click the icon of the new widget on the Widgets Panel.
 
-To add a new toplevel container, just make sure that no item is selected in the tree, and click on the container icon.
+To add a new top-level container, make sure that no item is selected in the tree, and click on the container icon.
 
 The columns displayed on the tree are the following:
 
@@ -43,29 +43,28 @@ The columns displayed on the tree are the following:
 
 **Class**: the widget class name.
 
-**R**: Row number in which this widget is positioned in the parent grid.
+**R**: The widget's positional row number in its parent container.
 
-**C**: Column number in which this widget is positioned in the parent grid.
+**C**: The widget's positional column number in its parent container.
 
-In the top of the tree there is a search box. It can be used to search an specific widget identifier or class name.
+Atop the tree, use the filter to search for a specific widget identifier or class name.
 
 
 ## Widget Properties Editor
 
-Allows to edit the properties of the current selected widget in the Widgets Tree.
+Edits the properties of the currently selected widget in the Widgets Tree.
 
-It is divided in three sections:
+It has three sections:
 
-**General**: shows the widget properties than can be edited.
+**General**: display properties
 
-**Layout**: allows to configure the layout of the widget. For now, the only layout supported is the grid method.
+**Layout**: layout manager choice and position with the parental container
 
-**Bindings**: allows to add new bindings to the widget.
+**Bindings**: if possible, a call back function
 
 
 ## Preview Panel
 
-Shows a preview of all toplevel widgets in the Widgets Tree.
+See a preview of all top-level widgets in the Widgets Tree.
 
-Each toplevel widget is surrounded by a blue box and its unique identifier. You can drag the identifier to increase the size of the preview (this will depend on the layout configuration of the toplevel widget)
-
+The blue lines and tags only appear in the preview. Thin blue lines mark the perimeter of each container. A lower-right blue displays the container's unique identifier. Dragging the blue identifier will resize some containers.  
