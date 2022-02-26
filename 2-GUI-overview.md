@@ -2,10 +2,8 @@
 
 The main interface is composed of the following sections:
 
-![main interface](img/overview_01.png)
-
-![overview_01](https://user-images.githubusercontent.com/8467919/155858091-ebe5918a-9527-4600-89e1-6d090c5e2f63.png)
-
+![overview_01a](https://user-images.githubusercontent.com/8467919/155858162-fe9c14b0-4e5e-4321-921e-b8fc79e2ea62.png)
+*macOS Catalina screen-shot of pygubu-designer v0.24*
 
 ## Widgets Panel
 
