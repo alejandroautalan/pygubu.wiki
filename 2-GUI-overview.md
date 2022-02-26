@@ -4,6 +4,8 @@ The main interface is composed of the following sections:
 
 ![main interface](img/overview_01.png)
 
+![overview_01](https://user-images.githubusercontent.com/8467919/155858091-ebe5918a-9527-4600-89e1-6d090c5e2f63.png)
+
 
 ## Widgets Panel
 
