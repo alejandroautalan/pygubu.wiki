@@ -10,7 +10,7 @@ In code, you can retrieve a reference of the tkinter variable using the builder 
 
 ***
 
-### An example with a set of radio buttons:
+### An example with a set of radio buttons.
 
 ![img1](img/controlvariables_001.png)
 
@@ -22,7 +22,7 @@ In code, you can retrieve a reference of the tkinter variable using the builder 
 
 Add the following line to the generated Python code.
   
-`print('current value is '  , self.builder.get_variable('tkvariable_name').get())  `
+`print('current value is '  , self.builder.get_variable('radiovar').get())  `
 
 When you pull the slider back and forth with the mouse, it will print different numbers.
 
