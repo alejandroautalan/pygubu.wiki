@@ -1,10 +1,10 @@
 # Control variable properties
 
-These come in handy while designing via GUI builder. You can link "varival" to a slider or entry widget. When you move the slider using a mouse at run-time, the "varival" number. It will change visibly in the entry widget, and your Python code can access it as follows:
+These come in handy while designing via GUI builder. You can link a "tkvariable" to a slider or entry widget. When you move the slider using a mouse at run-time, the "tkvariable" changes it value. It will change visibly in the entry widget, and your Python code can access it as follows:
  
-`print 'current value is '  , self.builder.tkvariables.__getitem__('varival').get()  `
+`print('current value is '  , self.builder.get_variable('tkvariable_name').get())  `
 
-Will print different numbers when you pull the slider back and forth with the mouse if you have followed the example code from this wiki. These vars will be uninitialized until the program user first operates the control.
+Will print different numbers when you pull the slider back and forth with the mouse if you have followed the example code from this wiki. These variables will be uninitialized until the program user first operates the control.
 
 ***
 
