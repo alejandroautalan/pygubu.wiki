@@ -1,25 +1,16 @@
-# Control variable properties
+# Control variable properties and their usage
 
-These come in handy while designing via GUI builder. You can link a "tkvariable" to a slider or entry widget. When you move the slider using a mouse at run-time, the "tkvariable" changes it value. It will change visibly in the entry widget, and your Python code can access it as follows:
- 
-`print('current value is '  , self.builder.get_variable('tkvariable_name').get())  `
+Some interactive tkinter widgets have properties named **variable** or **textvarible**. Those properties can contain **control variables**, objects used to control the value behind the widget. 
 
-Will print different numbers when you pull the slider back and forth with the mouse if you have followed the example code from this wiki. These variables will be uninitialized until the program user first operates the control.
+To define a variable, just put the variable's name in the property editor. Use the combo box to specify the type: StringVar, IntVar, DoubleVar or BooleanVar; StringVar is the default. See the tkinter documentation about how a widget manages each type.
 
-***
-
-Some tkinter widgets have properties named **variable** or **textvarible**. Those properties contain **control variables**, objects used to control the value behind the widget. This property accepts a string identifier used as the variable's name when creating a widget.
-
-## Using control variables in pygubu
-
-To define a variable, just put the variable's name in the property editor. By default, the variable created will be a tkinter **StringVar**. To specify a different type, you can use the combobox.
-
-The available types are StringVar, IntVar, DoubleVar, BooleanVar. See the tkinter documentation for knowing how a widget manages each type.
+You can link a "tkvariable" to a slider or entry widget and then programmatically access the changing value. These variables will be uninitialized until the user first operates the control.
 
 In code, you can retrieve a reference of the tkinter variable using the builder method **get_variable(name)**
 
+***
 
-### Example 1: Using control variable properties
+### An example with a set of radio buttons:
 
 ![img1](img/controlvariables_001.png)
 
@@ -28,6 +19,12 @@ In code, you can retrieve a reference of the tkinter variable using the builder 
 ![img1](img/controlvariables_003.png)
 
 ![img1](img/controlvariables_004.png)
+
+Add the following line to the generated Python code.
+  
+`print('current value is '  , self.builder.get_variable('tkvariable_name').get())  `
+
+When you pull the slider back and forth with the mouse, it will print different numbers.
 
 Interface file: [controlvariables.ui](examples/controlvariables.ui)
 
