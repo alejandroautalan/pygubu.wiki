@@ -1,1 +1,0 @@
-see [home](https://github.com/alejandroautalan/pygubu/wiki)
