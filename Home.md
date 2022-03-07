@@ -1,6 +1,6 @@
 Pygubu really shines as the **GUI builder** in a python RAD IDE, such as based on LiClipse (which includes git and debug GUIs, plus lint/pep tooling if so desired). Though some manual text editing remains.
 
-general usage:
+General usage:
 
 * [[overview of the GUI|2 GUI overview]]
 * [[Using the tk.Toplevel widget|5 Using-the-tk.Toplevel-Widget]]
@@ -14,8 +14,11 @@ general usage:
 * [[Apply padding to one side of widget|Apply padding to one side of a widget]]
 * [[Incorporating a custom widget|IncorporateCustomWidget]]
 
-advanced use of Pygubu:
+Advanced use of Pygubu:
 
 * [[PathChooserInput|PathChooserInput]]
 
-Without TkApplication, you cannot have menus (see [page 5](https://github.com/alejandroautalan/pygubu/wiki/5-TkApplication-vs-Tk.Toplevel)).
+Contributing:
+
+* [[DevHowto|Howto prepare development environment]]
+* [[TranslateHowto|Howto translate pygubu-designer to my language]]
