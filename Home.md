@@ -2,7 +2,7 @@ Pygubu really shines as the **GUI builder** in a python RAD IDE, such as based o
 
 General usage:
 
-* [[overview of the GUI|2 GUI overview]]
+* [[Overview of the GUI|2 GUI overview]]
 * [[Using the tk.Toplevel widget|5 Using-the-tk.Toplevel-Widget]]
 * [[TkApplication class vs tk.Toplevel widget|4 TkApplication vs tk.Toplevel]]
 * [[Widget command properties|CommandProperties]]
@@ -20,5 +20,5 @@ Advanced use of Pygubu:
 
 Contributing:
 
-* [[DevHowto|Howto prepare development environment]]
-* [[TranslateHowto|Howto translate pygubu-designer to my language]]
+* [[Howto prepare development environment|DevHowto]]
+* [[Howto translate pygubu-designer to my language|TranslateHowto]]
