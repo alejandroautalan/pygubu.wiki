@@ -18,7 +18,7 @@ Start translating the strings to your language. Then save the file in the folder
 
 To test the translation just start pygubudesigner in the development environment.
 
-   python -m pygubudesigner
+    python -m pygubudesigner
 
 If you do not see the strings translated, try to configure the LANG environment variable:
 
