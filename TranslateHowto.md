@@ -1,6 +1,6 @@
 # Translating pygubu-designer to your language
 
-First of all, prepare a development environment in your computer following the instructions [[here|TranslateHowto]].
+First of all, prepare a development environment in your computer following the instructions [[here|DevHowto]].
 
 Download and install [[poedit|https://poedit.net]]. This app will help you to translate the strings and generate the required files.
 
