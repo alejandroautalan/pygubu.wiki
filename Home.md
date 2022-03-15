@@ -2,7 +2,6 @@ Pygubu really shines as the **GUI builder** in a python RAD IDE, such as based o
 
 General usage:
 
-* [[Overview of the GUI|2 GUI overview]]
 * [[Using the tk.Toplevel widget|5 Using-the-tk.Toplevel-Widget]]
 * [[TkApplication class vs tk.Toplevel widget|4 TkApplication vs tk.Toplevel]]
 * [[Widget command properties|CommandProperties]]
