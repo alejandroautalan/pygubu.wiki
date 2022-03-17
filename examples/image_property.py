@@ -1,30 +1,31 @@
-# image_property.py
-import os
-import tkinter as tk
+#!/usr/bin/python3
+import pathlib
 import pygubu
 
+PROJECT_PATH = pathlib.Path(__file__).parent
+PROJECT_UI = PROJECT_PATH / "image_property.ui"
 
-class MyApplication(pygubu.TkApplication):
 
-    def _create_ui(self):
-        #1: Create a builder
+class MyApplication:
+
+    def __init__(self, master=None):
+        # 1: Create a builder
         self.builder = builder = pygubu.Builder()
 
-        #2: Load an ui file
-        builder.add_from_file('image_property.ui')
+        # 2: Load an ui file
+        builder.add_from_file(PROJECT_UI)
 
-        #3: Set images path before creating any widget
-        img_path = os.path.join(os.path.abspath(os.path.dirname(__file__)), '..', 'img')
-        img_path = os.path.abspath(img_path)
+        # 3: Set images path before creating any widget
+        img_path = PROJECT_PATH.parent / 'img'
         builder.add_resource_path(img_path)
 
-        #4: Create the widget using self.master as parent
-        self.mainwindow = builder.get_object('mainwindow', self.master)
-        
-        self.set_title('Image property')
+        # 4: Create the widget using self.master as parent
+        self.mainwindow = builder.get_object('mainwindow', master)
+
+    def run(self):
+        self.mainwindow.mainloop()
 
 
 if __name__ == '__main__':
-    root = tk.Tk()
-    app = MyApplication(root)
+    app = MyApplication()
     app.run()

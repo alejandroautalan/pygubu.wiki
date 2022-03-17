@@ -1,27 +1,34 @@
-# menu.py
-import tkinter as tk
+#!/usr/bin/python3
+import pathlib
 from tkinter import messagebox
 import pygubu
 
-class MyApplication(pygubu.TkApplication):
 
-    def _create_ui(self):
-        #1: Create a builder
+PROJECT_PATH = pathlib.Path(__file__).parent
+PROJECT_UI = PROJECT_PATH / "menu.ui"
+
+
+class MyApplication:
+
+    def __init__(self, master=None):
+        # 1: Create a builder
         self.builder = builder = pygubu.Builder()
 
-        #2: Load an ui file
-        builder.add_from_file('menu.ui')
+        # 2: Load an ui file
+        builder.add_from_file(PROJECT_UI)
 
-        #3: Create the widget using self.master as parent
-        self.mainwindow = builder.get_object('mainwindow', self.master)
+        # 3: Create the widget using self.master as parent
+        self.mainwindow = builder.get_object('mainwindow', master)
 
         # Set main menu
-        self.mainmenu = menu = builder.get_object('mainmenu', self.master)
-        self.set_menu(menu)
+        self.mainmenu = builder.get_object('mainmenu', self.mainwindow)
+        self.mainwindow.configure(menu=self.mainmenu)
 
         # Configure callbacks
         builder.connect_callbacks(self)
 
+    def run(self):
+        self.mainwindow.mainloop()
 
     def on_mfile_item_clicked(self, itemid):
         if itemid == 'mfile_open':
@@ -29,14 +36,12 @@ class MyApplication(pygubu.TkApplication):
 
         if itemid == 'mfile_quit':
             messagebox.showinfo('File', 'You clicked Quit menuitem. Byby')
-            self.quit();
-
+            self.mainwindow.quit()
 
     def on_about_clicked(self):
         messagebox.showinfo('About', 'You clicked About menuitem')
 
 
 if __name__ == '__main__':
-    root = tk.Tk()
-    app = MyApplication(root)
+    app = MyApplication()
     app.run()

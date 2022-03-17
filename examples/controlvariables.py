@@ -1,25 +1,27 @@
-# controlvariables.py
-import os
-import tkinter as tk
+#!/usr/bin/python3
+import pathlib
 import pygubu
 
+PROJECT_PATH = pathlib.Path(__file__).parent
+PROJECT_UI = PROJECT_PATH / "controlvariables.ui"
 
-class MyApplication(pygubu.TkApplication):
 
-    def _create_ui(self):
-        #1: Create a builder
+class MyApplication:
+
+    def __init__(self, master=None):
+        # 1: Create a builder
         self.builder = builder = pygubu.Builder()
 
-        #2: Load an ui file
-        builder.add_from_file('controlvariables.ui')
+        # 2: Load an ui file
+        builder.add_from_file(PROJECT_UI)
 
-        #3: Create the widget using self.master as parent
-        self.mainwindow = builder.get_object('mainwindow', self.master)
-        
-        self.set_title('Control variable properties')
+        # 3: Create the main window
+        self.mainwindow = builder.get_object('mainwindow', master)
+
+    def run(self):
+        self.mainwindow.mainloop()
 
 
 if __name__ == '__main__':
-    root = tk.Tk()
-    app = MyApplication(root)
+    app = MyApplication()
     app.run()
