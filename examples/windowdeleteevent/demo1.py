@@ -1,10 +1,11 @@
-#demo1.py
-from __future__ import print_function
-try:
-    import tkinter as tk
-except:
-    import Tkinter as tk
+#!/usr/bin/python3
+import pathlib
+import tkinter as tk
 import pygubu
+
+
+PROJECT_PATH = pathlib.Path(__file__).parent
+PROJECT_UI = PROJECT_PATH / "demo1.ui"
 
 
 class Application:
@@ -14,10 +15,10 @@ class Application:
         self.mainwindow = builder.get_object('mainwindow', master)
         # Connect Delete event to a toplevel window
         master.protocol("WM_DELETE_WINDOW", self.on_close_window)
-        
+
     def on_close_window(self, event=None):
         print('On close window')
-        
+
         # Call destroy on toplevel to finish program
         self.mainwindow.master.destroy()
 

@@ -1,39 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
-<interface>
-  <object id="mainwindow" class="tk.Toplevel">
+<interface version="1.2">
+  <object class="tk.Toplevel" id="mainwindow">
     <property name="height">200</property>
     <property name="width">200</property>
     <child>
-      <object id="mainframe" class="ttk.Frame">
+      <object class="ttk.Frame" id="mainframe">
         <property name="height">200</property>
         <property name="padding">5</property>
         <property name="width">200</property>
-        <layout>
-          <property name="column">0</property>
-          <property name="propagate">True</property>
-          <property name="row">0</property>
+        <layout manager="pack">
+          <property name="side">top</property>
         </layout>
         <child>
-          <object id="Label_1" class="ttk.Label">
+          <object class="ttk.Label" id="Label_1">
             <property name="padding">0 10</property>
             <property name="text" translatable="yes">A tkcalendar DateEntry Widget:</property>
-            <layout>
-              <property name="column">0</property>
-              <property name="propagate">True</property>
-              <property name="row">0</property>
+            <layout manager="pack">
+              <property name="side">top</property>
             </layout>
           </object>
         </child>
         <child>
-          <object id="dateentry_1" class="tkcalendarwidgets.dateentry">
-            <layout>
-              <property name="column">0</property>
-              <property name="propagate">True</property>
-              <property name="row">1</property>
+          <object class="tkcalendarwidgets.dateentry" id="dateentry_1">
+            <layout manager="pack">
+              <property name="side">top</property>
             </layout>
           </object>
         </child>
       </object>
     </child>
   </object>
-</interface> 
+</interface>

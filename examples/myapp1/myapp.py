@@ -1,11 +1,9 @@
- # file: myapp.py
-
-import os
+#!/usr/bin/python3
+import pathlib
 import pygubu
 
-
-PROJECT_PATH = os.path.dirname(__file__)
-PROJECT_UI = os.path.join(PROJECT_PATH, "main.ui")
+PROJECT_PATH = pathlib.Path(__file__).parent
+PROJECT_UI = PROJECT_PATH / "main.ui"
 
 
 class MyApp:
@@ -15,10 +13,10 @@ class MyApp:
         builder.add_from_file(PROJECT_UI)
         self.mainwindow = builder.get_object('mainwindow')
         builder.connect_callbacks(self)
-    
 
     def run(self):
         self.mainwindow.mainloop()
+
 
 if __name__ == '__main__':
     app = MyApp()
