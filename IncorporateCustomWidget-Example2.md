@@ -162,4 +162,33 @@ Pygubu-designer supports editing the following property editors:
 - imageentry: 
 - pixelcoordinateentry: 
 - relativeentry:
+- stickyentry: sticky editor
+- tkvarentry: tk variable name editor
 
+So back to our properties. Lets define an editor for them:
+
+year: integernumber
+month: integernumber
+day: integernumber
+headersbackground: colorentry
+headersforeground: colorentry
+
+Note: we are keeping the things simple here.
+
+
+```python
+# file: tkcalendarwidgets.py
+
+# ...
+
+class DateEntryBuilder(BuilderObject):
+    class_ = DateEntry
+    
+    OPTIONS_STANDARD = ('cursor', 'font', 'borderwidth', 'state',
+                        'foreground', 'background', 'selectbackground',
+                        'selectforeground')
+    OPTIONS_SPECIFIC =  ('disabledbackground', 'disabledforeground')
+    properties = OPTIONS_STANDARD + OPTIONS_SPECIFIC
+
+# ...
+```
