@@ -20,4 +20,3 @@ Advanced use of Pygubu:
 Contributing:
 
 * [[Howto prepare development environment|DevHowto]]
-* [[Howto translate pygubu-designer to my language|TranslateHowto]]
