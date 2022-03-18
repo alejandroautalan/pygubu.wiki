@@ -4,10 +4,6 @@ General usage:
 
 * [[Using the tk.Toplevel widget|5 Using-the-tk.Toplevel-Widget]]
 
-Advanced use of Pygubu:
-
-* [[PathChooserInput|PathChooserInput]]
-
 Contributing:
 
 * [[Howto prepare development environment|DevHowto]]
