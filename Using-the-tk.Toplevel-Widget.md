@@ -1,5 +1,4 @@
-The tk.Toplevel widget was added to pygubu to replace the functionality of the TkApplication helper class.
-It allows configuring a Toplevel widget using the pygubu-designer.
+Tk.Toplevel is a helper class, it allows configuring a Toplevel widget.
 
 ## Usage recomendations
 
