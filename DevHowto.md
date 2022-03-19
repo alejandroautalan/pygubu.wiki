@@ -17,21 +17,16 @@ mkdir mypygubu-project
 cd mypygubu-project
 
 # Create a virtual environment called venv
-python -m venv venv
+python3 -m venv venv
 
 # activate virtual environment
 source ./venv/Scripts/activate
 
-# clone pygubu-designer repository (Or your own fork of pygubu-designer repo)
-git clone https://github.com/alejandroautalan/pygubu-designer.git
+# clone pygubu repository (Or your own fork of pygubu repo)
+git clone https://github.com/alejandroautalan/pygubu.git
 
-# Change to pygubu-designer folder, and install it in developer mode
-cd pygubu-designer
+# Change to pygubu folder, and install it in developer mode
+cd pygubu
 pip install -e ./
 
-# generate PO files for developer mode
-./pygubudesigner.sh msgf
-
-# Run designer
-python -m pygubudesigner
 ```
